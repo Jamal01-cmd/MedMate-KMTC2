@@ -25,6 +25,7 @@
     "zod": "^3.24.2"
   },
   "devDependencies": {
+    "@netlify/plugin-nextjs": "^5.16.14",
     "@next/swc-wasm-nodejs": "^15.5.18",
     "@types/node": "^22.13.10",
     "@types/react": "^19.0.12",
